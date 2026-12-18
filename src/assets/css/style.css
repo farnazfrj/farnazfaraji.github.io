@@ -153,3 +153,16 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;margin:0}d
 .aim-episode-row:last-child{border:0}
 @media(max-width:680px){.aim-podcast-card{grid-template-columns:minmax(0,1fr);padding:20px}.aim-podcast-cover,.aim-podcast-cover-fallback{width:130px;height:130px}.aim-mem-item{grid-template-columns:52px minmax(0,1fr);gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.roots path{animation:none}}
+
+/* Drop-down menu */
+.top .wrap{flex-wrap:nowrap;align-items:center}
+.menu{position:relative;margin-left:auto}
+.menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid var(--line);border-radius:4px;font-size:16px;user-select:none}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.menu[open] summary{background:var(--soft)}.menu[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.menu summary:hover{background:var(--soft)}
+.top .menu nav{position:absolute;right:0;top:calc(100% + 6px);z-index:20;display:block;min-width:210px;margin:0;padding:6px 0;background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.1)}
+.top .menu nav a{display:block;margin:0;padding:10px 18px;border:0;white-space:nowrap}
+.top .menu nav a:hover,.top .menu nav a:focus-visible{background:var(--soft)}
+.top .menu nav a[aria-current]{border:0;font-weight:600;box-shadow:inset 3px 0 var(--link)}

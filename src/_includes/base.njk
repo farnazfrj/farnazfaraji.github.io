@@ -28,11 +28,22 @@
   <body>
     <header class="top"><div class="wrap">
       <a class="brand" href="/">{{ site.shortName }}</a>
+      <details class="menu">
+      <summary>Menu</summary>
       <nav aria-label="Main">
         {%- for item in navigation %}
         <a href="{{ item.url }}"{% if item.url in page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {%- endfor %}
       </nav>
+      </details>
+      <script>
+        // Closes the menu after a choice, a click elsewhere or the Escape key
+        (() => {
+          const menu = document.querySelector(".menu");
+          document.addEventListener("click", (e) => { if (!menu.contains(e.target) || e.target.closest(".menu a")) menu.open = false; });
+          document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
+        })();
+      </script>
     </div></header>
     <main>
       {%- if isHome %}

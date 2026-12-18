@@ -191,6 +191,8 @@ Edit `src/_data/publications.json`. Add a new entry to the appropriate section:
 }
 ```
 
+For a small work without its own page, skip step 2 and put a full web address in `url`, such as `https://icomossdgwg.com/mapping-heritage/`.
+
 ### Change the ongoing applications line
 
 In the same file, under "Grants and Funding", edit the `ongoing` list. Leave it as `[]` to hide the line:

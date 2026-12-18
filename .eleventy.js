@@ -4,6 +4,13 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/files");
   eleventyConfig.addPassthroughCopy("src/CNAME");
 
+  // Data files: ignore a leftover comma after the last item, so it can't break the site
+  eleventyConfig.addDataExtension("json", (text) =>
+    JSON.parse(
+      text.replace(/"(?:\\.|[^"\\])*"|,(?=\s*[}\]])/g, (m) => (m === "," ? "" : m))
+    )
+  );
+
   return {
     dir: {
       input: "src",

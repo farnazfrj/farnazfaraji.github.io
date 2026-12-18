@@ -5,18 +5,27 @@
       "items": [
         {
           "title": "Cultural Heritage and the Planning of European Landscapes (HERILAND)",
-          "venue": "2021 – 2024. Doctoral Candidate and Early Stage Researcher within the EU-funded HERILAND network (Marie Skłodowska-Curie Actions).",
+          "date": "2021 – 2024",
+          "venue": "Doctoral Candidate and Early Stage Researcher within the EU-funded HERILAND network (Marie Skłodowska-Curie Actions).",
           "link": "https://www.heriland.eu",
           "github": "",
           "writers": ["Marie Skłodowska-Curie Doctoral Fellowship (Horizon 2020)"]
         },
         {
           "title": "Sustainability for Architectural Heritage (SAH)",
-          "venue": "2020 - 2023. Co-designed syllabises, and modules for MA in Conservation and Restoration of Historic Sites and Monuments (University of Tehran)",
+          "date": "2020 – 2023",
+          "venue": "Co-designed syllabuses and modules for MA in Conservation and Restoration of Historic Sites and Monuments (University of Tehran)",
           "link": "https://international.ut.ac.ir/en/news/20407/capacity-building-in-sustainability-for-architectural-heritage-sah-",
           "github": "",
           "writers": ["Erasmus+ Scholarship"]
         }
+      ],
+      "ongoing": [
+        {"title": "PULSE: Peri-Urban Landscapes under Large-Scale Housing Development – Linking Spatial Change and Lived Experience", "scheme": "Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowship 2026", "host": "Universidad San Pablo-CEU, Madrid, Spain", "people": "Supervisors: Dr Eva Juana Rodríguez Romero and Dr Rocío Santo-Tomás Muro"},
+        {"title": "Home Elsewhere", "scheme": "Humboldt Research Fellowship, Alexander von Humboldt Foundation", "host": "Technische Universität Berlin, Germany"}
+      ],
+      "unsuccessful": [
+        {"title": "Green Traces: Migrant Place-Making, Heritage and Nature-Based Heat Resilience in European Cities", "scheme": "AXA New Gen Fellowship 2026, AXA Research Fund", "host": "University of Aberdeen, United Kingdom"}
       ]
     },
     {
@@ -41,6 +50,14 @@
     {
       "title": "Journal Papers",
       "items": [
+        {
+          "title": "Reframing Historic Landscape Characterisation (HLC) Approach in the Iranian Context: An Analysis Based on the Existing Laws and Regulations.",
+          "venue": "Culture of Islamic Architecture and Urbanism Journal.",
+          "date": "Accepted",
+          "link": "",
+          "github": "",
+          "writers": ["Faraji, F.", "Fadaei Nezhad, S."]
+        },
         {
           "title": "Remapping Belonging: Integrating Immigrant Perceptions into Historic Landscape Characterisation through PPGIS.",
           "venue": "Landscape Research.",
@@ -74,7 +91,7 @@
           "writers": ["Faraji, F.", "Yaldaei, M. ", "Nezhad Ebrahimi, A. "]
         },
         {
-          "title": "An Evaluation of The Role of NGOs in Heritage Conservation; A Comprative Study on Iran and France",
+          "title": "An Evaluation of The Role of NGOs in Heritage Conservation; A Comparative Study on Iran and France",
           "venue": "HOVIATESHAHR, Issue 1 Vol. 12",
           "date": "2018",
           "link": "",
@@ -122,7 +139,7 @@
           "title": "Belongingness in the in-between fields: Migrants' Perception of English Urban Landscapes; Case Study of Newcastle Upon Tyne.",
           "venue": "History & Heritage, AMPS Prague Conference. Online Presentation.",
           "date": "2023",
-          "link": "https://www.youtube.com/watch?v=I2u1l0pO1A",
+          "link": "https://www.youtube.com/watch?v=I2u1fJ0pO1A",
           "github": "",
           "writers": ["Faraji, F. "]
         },

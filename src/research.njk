@@ -3,27 +3,45 @@ layout: base.njk
 title: Research
 permalink: /research/
 ---
-
-{%- for section in publications.sections %} {%- if section.title %}
-<h6 class="title">{{ section.title }}</h6>
-<div class="publication_container">
-  {%- for item in section.items %}
-  <div class="publications_item">
-    <div class="publications_header">
-      {%- if item.writers.length > 0 %} {%- for writer in item.writers %}
-      <span>{{ writer }}</span>{{ ", " if not loop.last }} {%- endfor %} {%- endif %} {%- if
-      item.date %}<span>({{ item.date }}).</span>{% endif %}
-      <h2>{{ item.title }}</h2>
-    </div>
-    <p>{{ item.venue }}</p>
-    <ul class="publications_footer">
-      {%- if item.link %}
-      <li><a href="{{ item.link }}" target="_blank">View</a></li>
-      {%- endif %} {%- if item.github %}
-      <li><a href="{{ item.github }}" target="_blank">Github</a></li>
-      {%- endif %}
+<p class="jump">
+  {%- for section in publications.sections %}
+  <a href="#{{ section.title | slugify }}">{{ section.title }} <b>{{ section.items.length }}</b></a>
+  {%- endfor %}
+</p>
+{%- for section in publications.sections %}
+<section id="{{ section.title | slugify }}">
+  <h2>{{ section.title }}</h2>
+  <ul class="rows">
+    {%- for item in section.items %}
+    <li>
+      <span class="when">{{ item.date }}</span>
+      <div>
+        <h3>{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+        {% if item.writers.length %}<p>{% for w in item.writers %}{% if "Faraji" in w %}<b>{{ w | trim }}</b>{% else %}{{ w | trim }}{% endif %}{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
+        <p class="quiet">{{ item.venue }}{% if item.github %} <a href="{{ item.github }}">GitHub</a>{% endif %}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- if section.ongoing %}
+  <div class="ongoing">
+    <h3>Ongoing Grant Applications</h3>
+    <ul>
+      {%- for item in section.ongoing %}
+      <li><b>{{ item.title }}</b><br />{{ item.scheme }}. {{ item.host }}{% if item.people %}<br /><span class="quiet">{{ item.people }}</span>{% endif %}</li>
+      {%- endfor %}
     </ul>
   </div>
-  {%- endfor %}
-</div>
-{%- endif %} {%- endfor %}
+  {%- endif %}
+  {%- if section.unsuccessful %}
+  <div class="ongoing">
+    <h3>Unsuccessful Grant Applications</h3>
+    <ul>
+      {%- for item in section.unsuccessful %}
+      <li><b>{{ item.title }}</b><br />{{ item.scheme }}. {{ item.host }}{% if item.people %}<br /><span class="quiet">{{ item.people }}</span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endif %}
+</section>
+{%- endfor %}

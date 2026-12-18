@@ -3,32 +3,18 @@ layout: base.njk
 title: Work Experience
 permalink: /work/
 ---
-
-<h1 class="title">Work Experience</h1>
-
-<div id="jobs_data">
+<ul class="rows first">
   {%- for job in work %}
-  <div class="job_item">
-    <div class="job_header">
-      <div>
-        <h1>{{ job.title }},</h1>
-        <h2>{{ job.company }}</h2>
-      </div>
-      <div>
-        <span>{{ job.start }} - {{ job.end if job.end else "Present" }}</span>
-        <span class="job_location">{{ job.location }}</span>
-      </div>
-    </div>
-    <p>{{ job.description }}</p>
-    {%- if job.achievements.length > 0 %}
+  <li>
+    <span class="when">{{ job.start }} – {{ job.end if job.end else "Present" }}</span>
     <div>
-      <ul>
-        {%- for achievement in job.achievements %}
-        <li>{{ achievement }}</li>
-        {%- endfor %}
-      </ul>
+      <h3>{{ job.title }}</h3>
+      <p><b>{{ job.company }}</b>, {{ job.location }}</p>
+      {%- if job.description %}<p>{{ job.description }}</p>{% endif %}
+      {%- if job.achievements.length > 0 %}
+      <ul>{% for a in job.achievements %}<li>{{ a }}</li>{% endfor %}</ul>
+      {%- endif %}
     </div>
-    {%- endif %}
-  </div>
+  </li>
   {%- endfor %}
-</div>
+</ul>

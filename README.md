@@ -4,7 +4,30 @@ Personal academic website of Farnaz Faraji, built with [Eleventy](https://www.11
 
 Originally based on [Academic CV](https://github.com/simamojtahedi/Academic-cv) by [@simamojtahedi](https://github.com/simamojtahedi), rewritten with 11ty for maintainability.
 
-## Getting started (macOS)
+## Quick edits on GitHub (nothing to install)
+
+1. Open the file on GitHub, for example `src/teaching.njk`.
+2. Click the pencil icon (**Edit this file**).
+3. Change the text, then click **Commit changes**.
+4. Wait about a minute. The **Actions** tab shows a green tick when the site is live.
+
+| To change | Edit |
+| --- | --- |
+| Home page text | `src/index.njk` |
+| Papers, grants, ongoing and unsuccessful applications | `src/_data/publications.json` |
+| Jobs | `src/_data/work.json` |
+| Courses, workshops, talks | `src/teaching.njk` |
+| Hobbies, memberships, podcast | `src/as-i-am.njk` |
+| Mumble Rambles | `src/mumble-rambles.njk` |
+| Emails on the Contact page | `src/contact.njk` |
+| Name, job title, profile links | `src/_data/site.json` |
+| Menu | `src/_data/navigation.json` |
+| Email at the bottom of every page | `src/_includes/base.njk` |
+| Colours and fonts | the `:root` line near the top of `src/assets/css/style.css` |
+
+In `.json` files, keep the quotation marks, and put a comma between items. If the Actions tab shows a red cross, the live site stays as it was: undo or fix the last edit.
+
+## Getting started on a Mac (optional, to preview changes first)
 
 You can use the built-in **Terminal** app on Mac. No need for VS Code or any other editor (though you can use any text editor you like to edit files).
 
@@ -93,7 +116,7 @@ src/
   assets/
     css/style.css      # All styles
     images/icons/      # Icon assets
-    scripts/           # AOS animation library, Bootstrap collapse
+    fonts/             # Open Sans font files
   files/
     profile.jpg        # Profile photo
     resume.pdf         # CV download
@@ -102,6 +125,7 @@ src/
   teaching.njk         # Teaching page
   work.njk             # Work experience page
   as-i-am.njk          # Personal / hobbies page
+  mumble-rambles.njk   # Mumble Rambles page
   contact.njk          # Contact info page
 ```
 
@@ -147,6 +171,16 @@ Edit `src/_data/publications.json`. Add a new entry to the appropriate section:
 }
 ```
 
+### Add or remove a grant application
+
+In the same file, under "Grants and Funding", edit the `ongoing` or `unsuccessful` list:
+
+```json
+{ "title": "Project title", "scheme": "Funding scheme", "host": "University, Country", "people": "Supervisor: Name" }
+```
+
+`people` is optional.
+
 ### Add a work experience entry
 
 Edit `src/_data/work.json`. Add a new entry at the top of the array:
@@ -177,8 +211,6 @@ layout: base.njk
 title: Workshops
 permalink: /workshops/
 ---
-
-<h1 class="title">Workshops</h1>
 
 <p>Your content here...</p>
 ```

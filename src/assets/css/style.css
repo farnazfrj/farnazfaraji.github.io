@@ -75,6 +75,12 @@ figcaption{font-size:14px;color:var(--quiet);margin-top:6px}
 .episode h3{font-size:17px}
 .page section>ul:not([class]),.plain{padding-left:1.2em;margin:0 0 12px}.page section>ul:not([class]) li,.plain li{padding:3px 0}
 .page section>p{max-width:48em}
+.intro.cover{grid-template-columns:minmax(0,1fr) 270px}.intro.cover img{border:1px solid var(--line)}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:24px}.maps figure{margin:0}.maps img{display:block;width:100%;border:1px solid var(--line)}
+.findings{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:22px 44px}.findings li{margin:0}.findings h3{font:600 17px/1.4 var(--sans);margin:0 0 4px}
+.page blockquote{margin:0 0 18px;padding:2px 0 2px 18px;border-left:3px solid var(--line);max-width:46em}
+.page blockquote cite{display:block;font-style:normal;font-size:15px;color:var(--quiet);margin-top:4px}
+@media(max-width:700px){.intro.cover,.maps{grid-template-columns:minmax(0,1fr)}.intro.cover figure{max-width:230px}}
 @media(max-width:700px){.intro{grid-template-columns:minmax(0,1fr)}.episodes{grid-template-columns:1fr 1fr;gap:24px 16px}}
 
 /* Inner pages */

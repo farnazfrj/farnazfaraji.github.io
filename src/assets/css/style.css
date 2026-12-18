@@ -194,3 +194,7 @@ body:has(main:not([hidden]) .hello) .brand img{display:none}
 .hello>.wrap:first-child>img,.hi .title{display:none}
 .hi h1{margin-bottom:10px}
 }
+
+/* Not shown on the page, but still read by screen readers and search engines */
+.unseen{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hi .unseen+p+p{margin-top:0}@media(max-width:899px){.hi .unseen+p+p{margin-top:12px}}

@@ -60,6 +60,9 @@ footer p{display:flex;flex-wrap:wrap;gap:6px 22px}
 .work h3{font-size:17px}.work p{color:var(--quiet);font-size:15px}
 .work.box{padding:0 0 22px}.work.box>:not(img){padding-inline:24px}.work.box img{margin-bottom:18px}
 .page .work h2{font-size:20px;margin-bottom:2px}.work.box p+p{color:var(--ink);font-size:16px;margin-top:8px}
+.page-works{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px}
+.page-works .work.box{padding-bottom:16px}.page-works .work.box>:not(img){padding-inline:16px}.page-works .work.box img{margin-bottom:12px}
+.page .page-works .work h2{font-size:17px;line-height:1.35}.page-works .work p{font-size:14px}.page-works .work.box p+p{font-size:14.5px;line-height:1.5;margin-top:6px}
 .work:hover h2,.work:hover h3,.episode:hover h3{text-decoration:underline;text-underline-offset:3px}
 .back{font-size:15px}.back a::before{content:"← "}
 .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 44px;padding-top:18px;align-items:start}

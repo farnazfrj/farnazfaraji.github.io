@@ -45,8 +45,8 @@ footer p{display:flex;flex-wrap:wrap;gap:6px 22px}
 @media(max-width:700px){.hello .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 48px}.me img{width:190px}}
 
 /* Inner pages */
-.field{padding:44px 0 0}
-.field h1{font-size:40px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.field{padding:36px 0 0}
+.field h1{font-size:32px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .page{padding-block:18px 72px}
 .page section,.aim-section{padding-top:40px}
 .page h2{font-size:26px;margin-bottom:12px}

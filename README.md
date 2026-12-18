@@ -14,11 +14,11 @@ Originally based on [Academic CV](https://github.com/simamojtahedi/Academic-cv) 
 | To change | Edit |
 | --- | --- |
 | Home page text | `src/index.njk` |
-| Papers, grants, ongoing and unsuccessful applications | `src/_data/publications.json` |
+| Papers, grants and ongoing applications | `src/_data/publications.json` |
 | Jobs | `src/_data/work.json` |
 | Courses, workshops, talks | `src/teaching.njk` |
 | Hobbies, memberships, podcast | `src/as-i-am.njk` |
-| Mumble Rambles | `src/mumble-rambles.njk` |
+| Mumble Rambles (hidden from the menu for now) | `src/mumble-rambles.njk` |
 | Emails on the Contact page | `src/contact.njk` |
 | Name, job title, profile links | `src/_data/site.json` |
 | Menu | `src/_data/navigation.json` |
@@ -171,15 +171,21 @@ Edit `src/_data/publications.json`. Add a new entry to the appropriate section:
 }
 ```
 
-### Add or remove a grant application
+### Change the ongoing applications line
 
-In the same file, under "Grants and Funding", edit the `ongoing` or `unsuccessful` list:
+In the same file, under "Grants and Funding", edit the `ongoing` list. Leave it as `[]` to hide the line:
 
 ```json
-{ "title": "Project title", "scheme": "Funding scheme", "host": "University, Country", "people": "Supervisor: Name" }
+"ongoing": ["MSCA Postdoctoral Fellowship (2026)", "Humboldt Research Fellowship"]
 ```
 
-`people` is optional.
+### Show Mumble Rambles in the menu
+
+Add this line to `src/_data/navigation.json`, above Contact:
+
+```json
+{ "title": "Mumble Rambles", "url": "/mumble-rambles/" },
+```
 
 ### Add a work experience entry
 

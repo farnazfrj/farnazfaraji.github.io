@@ -63,16 +63,12 @@ footer p{display:flex;flex-wrap:wrap;gap:6px 22px}
 .quiet{color:var(--quiet);font-size:15px}
 .rows h3 i,.tag{font-weight:400;font-style:italic;color:var(--quiet)}
 .rows h3 i::before{content:"("}.rows h3 i::after{content:")"}
-.ongoing{border-top:1px solid var(--line);padding-top:15px;font-size:15px}
-.ongoing h3{font-size:18px;margin-bottom:6px}
-.ongoing+.ongoing{border:0;padding-top:12px}
-.ongoing ul{margin:0;padding-left:1.2em;max-width:56em}
-.ongoing li{padding:5px 0}
+.ongoing{border-top:1px solid var(--line);padding-top:15px}
 .links{display:flex;flex-wrap:wrap;gap:6px 24px}
 .two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px 56px}
 .two ul{padding-left:1.2em}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;margin:0}dt{font-weight:600}dd{margin:0}
-.soon{padding-top:12px}
+.soon{padding:12px 0 16px}
 @media(max-width:680px){.rows>li,.two{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:10px}}
 
 /* As I Am */

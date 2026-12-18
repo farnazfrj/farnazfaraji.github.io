@@ -23,25 +23,8 @@ permalink: /research/
     </li>
     {%- endfor %}
   </ul>
-  {%- if section.ongoing %}
-  <div class="ongoing">
-    <h3>Ongoing Grant Applications</h3>
-    <ul>
-      {%- for item in section.ongoing %}
-      <li><b>{{ item.title }}</b><br />{{ item.scheme }}. {{ item.host }}{% if item.people %}<br /><span class="quiet">{{ item.people }}</span>{% endif %}</li>
-      {%- endfor %}
-    </ul>
-  </div>
-  {%- endif %}
-  {%- if section.unsuccessful %}
-  <div class="ongoing">
-    <h3>Unsuccessful Grant Applications</h3>
-    <ul>
-      {%- for item in section.unsuccessful %}
-      <li><b>{{ item.title }}</b><br />{{ item.scheme }}. {{ item.host }}{% if item.people %}<br /><span class="quiet">{{ item.people }}</span>{% endif %}</li>
-      {%- endfor %}
-    </ul>
-  </div>
+  {%- if section.ongoing.length %}
+  <p class="ongoing"><b>Ongoing applications:</b> {{ section.ongoing | join(", ") }}</p>
   {%- endif %}
 </section>
 {%- endfor %}

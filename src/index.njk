@@ -36,7 +36,7 @@ isHome: true
     <section class="box wide">
       <h2>Selected works</h2>
       <div class="works">
-        {%- for w in works %}{% if loop.index <= 2 %}
+        {%- for w in works %}{% if loop.index <= 3 %}
         <a class="work" href="{{ w.url }}"><img src="{{ w.image }}" alt="{{ w.alt }}" /><h3>{{ w.title }}</h3><p>{{ w.kind }}</p></a>
         {%- endif %}{% endfor %}
       </div>

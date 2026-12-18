@@ -178,7 +178,7 @@ Edit `src/_data/publications.json`. Add a new entry to the appropriate section:
 
 1. Upload a wide picture to `src/files/works/`.
 2. Copy a page in `src/selected-works/`, give it a new name, and change its `title`, `permalink` and text.
-3. Add a box to `src/_data/works.json`. The first two boxes also appear on the home page:
+3. Add a box to `src/_data/works.json`. The first three boxes also appear on the home page:
 
 ```json
 {

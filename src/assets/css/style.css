@@ -46,6 +46,12 @@ footer p{display:flex;flex-wrap:wrap;gap:6px 22px}
 .more{margin-top:auto;padding-top:16px}
 @media(max-width:700px){.hello{padding-block:28px 48px}.hello>.wrap:first-child,.boxes{grid-template-columns:minmax(0,1fr)}.hello>.wrap>img{width:180px}}
 
+.icons{display:flex;flex-wrap:wrap;gap:8px 14px}
+.icons a{display:flex;align-items:center;gap:8px;min-height:40px}
+.icons img{width:28px;height:28px;display:block}
+.icons a:hover img{opacity:.65}
+.icons.named{gap:4px 26px}
+
 /* Selected works */
 .works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:24px}
 .page-works{padding-top:14px}

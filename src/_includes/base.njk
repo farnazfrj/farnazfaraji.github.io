@@ -13,7 +13,7 @@
       <a class="brand" href="/">{{ site.shortName }}</a>
       <nav aria-label="Main">
         {%- for item in navigation %}
-        <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        <a href="{{ item.url }}"{% if item.url in page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {%- endfor %}
       </nav>
     </div></header>

@@ -16,6 +16,9 @@ Originally based on [Academic CV](https://github.com/simamojtahedi/Academic-cv) 
 | Home page text | `src/index.njk` |
 | Papers, grants and ongoing applications | `src/_data/publications.json` |
 | Jobs | `src/_data/work.json` |
+| Education page | `src/education.njk` |
+| Selected works boxes | `src/_data/works.json` |
+| Pages for each selected work | the files in `src/selected-works/` |
 | Courses, workshops, talks | `src/teaching.njk` |
 | Hobbies, memberships, podcast | `src/as-i-am.njk` |
 | Mumble Rambles (hidden from the menu for now) | `src/mumble-rambles.njk` |
@@ -168,6 +171,23 @@ Edit `src/_data/publications.json`. Add a new entry to the appropriate section:
   "link": "https://doi.org/...",
   "github": "",
   "writers": ["Author A.", "Author B."]
+}
+```
+
+### Add a selected work
+
+1. Upload a wide picture to `src/files/works/`.
+2. Copy a page in `src/selected-works/`, give it a new name, and change its `title`, `permalink` and text.
+3. Add a box to `src/_data/works.json`. The first two boxes also appear on the home page:
+
+```json
+{
+  "title": "Project title",
+  "kind": "Type of work, year",
+  "summary": "One sentence about it.",
+  "image": "/files/works/my-picture.jpg",
+  "alt": "What the picture shows",
+  "url": "/selected-works/my-project/"
 }
 ```
 

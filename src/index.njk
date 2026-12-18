@@ -5,41 +5,37 @@ isHome: true
 ---
 <div class="hello">
   <div class="wrap">
-    <div class="me">
-      <img src="{{ site.image }}" alt="Naz Faraji, smiling, wearing glasses" />
-      <h1>{{ site.name }}</h1>
-      <p>{{ site.jobTitle }}</p>
-    </div>
+    <img src="{{ site.image }}" alt="Naz Faraji, smiling, wearing glasses" />
     <div class="hi">
-      <h2>About Me</h2>
-      <p>Hi 👋! I am Farnaz, or in short, Naz.</p>
-      <p>I am currently a Teaching Fellow and Coordinator of the MSc Cultural Heritage programme at the University of Aberdeen.</p>
+      <h1>{{ site.name }}</h1>
+      <p class="quiet">{{ site.jobTitle }}</p>
+      <p>Hi 👋! I am Farnaz, or in short, Naz. I am currently a Teaching Fellow and Coordinator of the MSc Cultural Heritage programme at the University of Aberdeen.</p>
       <p>I welcome conversations about postdoctoral positions and collaborations. <a href="/contact/">Get in touch</a></p>
-
-      <h2>Research Interest</h2>
-      <p>My main interest in the following topics lies in the intersection of policy, research and community engagement:</p>
-      <ul>
-        <li>Urban Heritage Conservation, Management and Policy;</li>
-        <li>Landscapes, whether historic, industrial or cultural landscapes research, policy;</li>
-        <li>Spatial Analysis using GIS, PPGIS, AI based tools;</li>
-        <li>Creative and Participatory based approaches in research such as walking interviews, oral histories, crafts etc.;</li>
-        <li>Cultural Interpretations of Environments (both natural and human-built), Climate Change 🌎, and Ecologies (particularly interested in Birds 🦜 and Trees 🌳);</li>
-        <li>Place-making and Planning in Mixed and Marginalised neighbourhoods;</li>
-        <li>Architecture and Urbanism History, Theory and Heritage, particularly in the WENA, European Context.</li>
-      </ul>
-      <p>Recently, I grew fond of Lunar and Space Heritage 👩‍🚀🛰️</p>
-
-      <h2>Education</h2>
-      <ul>
-        <li><strong>PhD in History and Heritage of Cultural Landscapes and Urban Environments</strong>, Vrije Universiteit Amsterdam (VUA), Netherlands (2022 &ndash; 2026). Submitted 25 November 2025, defended 9 March 2026</li>
-        <li><strong>MA in Conservation and Rehabilitation of Urban Heritage</strong>, College of Fine Arts, University of Tehran, Iran (2016 &ndash; 2019)</li>
-        <li><strong>BSc in Architecture</strong>, University of Tabriz, Iran (2011 &ndash; 2015)</li>
-      </ul>
-
-      <h2>Qualifications</h2>
-      <ul>
-        <li><strong>Associate Fellow, Higher Education Academy (AFHEA)</strong>, Newcastle University, United Kingdom (Since June 2024)</li>
-      </ul>
     </div>
+  </div>
+  <div class="wrap boxes">
+    <section class="box">
+      <h2>Education</h2>
+      <ul class="short">
+        <li><b>PhD</b> History and Heritage of Cultural Landscapes and Urban Environments, Vrije Universiteit Amsterdam, 2026</li>
+        <li><b>MA</b> Conservation and Rehabilitation of Urban Heritage, University of Tehran, 2019</li>
+        <li><b>BSc</b> Architecture, University of Tabriz, 2015</li>
+      </ul>
+      <p class="more"><a href="/education/">More about my education</a></p>
+    </section>
+    <section class="box">
+      <h2>Research interest</h2>
+      <p>Heritage, landscapes and communities, where policy, research and community engagement meet. I work with walking interviews, participatory mapping (PPGIS) and GIS.</p>
+      <p class="more"><a href="/research/#interests">All research interests</a></p>
+    </section>
+    <section class="box wide">
+      <h2>Selected works</h2>
+      <div class="works">
+        {%- for w in works %}{% if loop.index <= 2 %}
+        <a class="work" href="{{ w.url }}"><img src="{{ w.image }}" alt="{{ w.alt }}" /><h3>{{ w.title }}</h3><p>{{ w.kind }}</p></a>
+        {%- endif %}{% endfor %}
+      </div>
+      <p class="more"><a href="/selected-works/">All selected works</a></p>
+    </section>
   </div>
 </div>

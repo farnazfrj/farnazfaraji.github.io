@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Selected Works
+permalink: /selected-works/
+---
+<div class="works page-works">
+  {%- for w in works %}
+  <a class="work box" href="{{ w.url }}"><img src="{{ w.image }}" alt="{{ w.alt }}" /><h2>{{ w.title }}</h2><p class="quiet">{{ w.kind }}</p><p>{{ w.summary }}</p></a>
+  {%- endfor %}
+</div>

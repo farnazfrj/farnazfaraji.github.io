@@ -29,7 +29,7 @@ permalink: /research/
       <div>
         <h3>{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
         {% if item.writers.length %}<p>{% for w in item.writers %}{% if "Faraji" in w %}<b>{{ w | trim }}</b>{% else %}{{ w | trim }}{% endif %}{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
-        <p class="quiet">{{ item.venue }}{% if item.github %} <a href="{{ item.github }}">GitHub</a>{% endif %}</p>
+        {% if item.venue or item.github %}<p class="quiet">{{ item.venue }}{% if item.github %} <a href="{{ item.github }}">GitHub</a>{% endif %}</p>{% endif %}
       </div>
     </li>
     {%- endfor %}

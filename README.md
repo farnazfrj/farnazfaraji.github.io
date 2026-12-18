@@ -16,6 +16,7 @@ Originally based on [Academic CV](https://github.com/simamojtahedi/Academic-cv) 
 | Home page text | `src/index.njk` |
 | Papers, grants and ongoing applications | `src/_data/publications.json` |
 | Jobs | `src/_data/work.json` |
+| Future research page | `src/future-research.njk` |
 | Education page | `src/education.njk` |
 | Selected works boxes | `src/_data/works.json` |
 | Pages for each selected work | the files in `src/selected-works/` |

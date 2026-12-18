@@ -3,8 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{{ title }} | {{ site.shortName }}</title>
-    <meta name="description" content="{{ site.name }}. {{ site.jobTitle }}." />
+    {%- set pageTitle = searchTitle or (title + " | " + site.name) %}
+    {%- set pageText = description or (site.name + ". " + site.jobTitle + ".") %}
+    <title>{{ pageTitle }}</title>
+    <meta name="description" content="{{ pageText }}" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{ site.name }}" />
+    <meta property="og:title" content="{{ pageTitle }}" />
+    <meta property="og:description" content="{{ pageText }}" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+    <meta property="og:image" content="{{ site.url }}/files/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Portrait of {{ site.name }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {%- if isHome %}
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Farnaz Faraji","alternateName":["Naz Faraji","Farnaz (Naz) Faraji"],"url":"{{ site.url }}/","image":"{{ site.url }}{{ site.image }}","jobTitle":"Teaching Fellow in Cultural Heritage","worksFor":{"@type":"CollegeOrUniversity","name":"University of Aberdeen"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Vrije Universiteit Amsterdam"},{"@type":"CollegeOrUniversity","name":"University of Tehran"},{"@type":"CollegeOrUniversity","name":"University of Tabriz"}],"knowsAbout":["Landscape heritage","Migration","Place-making","Participatory mapping","PPGIS","Historic Landscape Characterisation"],"sameAs":[{% for l in site.social %}{{ l.url | dump | safe }}{% if not loop.last %},{% endif %}{% endfor %}]}</script>
+    {%- endif %}
     <link rel="icon" type="image/png" href="/assets/images/icons/favicon.png" />
     <link href="/assets/css/style.css?v={{ cssVersion }}" type="text/css" rel="stylesheet" />
   </head>

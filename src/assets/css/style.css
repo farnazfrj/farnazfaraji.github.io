@@ -85,6 +85,9 @@ figcaption{font-size:14px;color:var(--quiet);margin-top:6px}
 .findings+p{margin-top:16px}
 .after{margin-top:24px}.maps.areas{grid-template-columns:38fr 62fr;margin-top:18px}
 @media(max-width:700px){.maps.areas{grid-template-columns:minmax(0,1fr)}.maps.areas figure:first-child{max-width:230px}}
+.box.full{grid-column:1/-1}.box.full p{max-width:56em}
+.lead{padding-top:18px;max-width:46em}.lead .big{font-size:20px;line-height:1.5;font-weight:600}.lead p+p{margin-top:12px}
+.ask{font-weight:600;color:var(--link)}.ask+p{margin-top:8px}.page .plan{margin-top:14px}
 .findings{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:22px 44px}.findings li{margin:0}.findings h3{font:600 16px/1.4 var(--sans);margin:0 0 4px}
 .page blockquote{margin:0 0 18px;padding:2px 0 2px 18px;border-left:3px solid var(--line);max-width:46em}
 .page blockquote cite{display:block;font-style:normal;font-size:15px;color:var(--quiet);margin-top:4px}

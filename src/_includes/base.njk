@@ -28,20 +28,21 @@
   <body>
     <header class="top"><div class="wrap">
       <a class="brand" href="/">{{ site.shortName }}</a>
-      <details class="menu">
-      <summary>Menu</summary>
-      <nav aria-label="Main">
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Main">
         {%- for item in navigation %}
         <a href="{{ item.url }}"{% if item.url in page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {%- endfor %}
       </nav>
-      </details>
       <script>
-        // Closes the menu after a choice, a click elsewhere or the Escape key
+        // On phones the menu opens from a button. On computers it is always shown at the side.
         (() => {
-          const menu = document.querySelector(".menu");
-          document.addEventListener("click", (e) => { if (!menu.contains(e.target) || e.target.closest(".menu a")) menu.open = false; });
-          document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
+          const top = document.querySelector(".top"), button = top.querySelector(".menu");
+          const set = (open) => { top.classList.toggle("open", open); button.setAttribute("aria-expanded", open); };
+          top.classList.add("ready");
+          button.addEventListener("click", () => set(!top.classList.contains("open")));
+          document.addEventListener("click", (e) => { if (!top.contains(e.target) || e.target.closest(".top a")) set(false); });
+          document.addEventListener("keydown", (e) => { if (e.key === "Escape" && top.classList.contains("open")) { set(false); button.focus(); } });
         })();
       </script>
     </div></header>

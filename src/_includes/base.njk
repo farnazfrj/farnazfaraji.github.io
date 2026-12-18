@@ -27,7 +27,8 @@
   </head>
   <body>
     <header class="top"><div class="wrap">
-      <a class="brand" href="/">{{ site.shortName }}</a>
+      <a class="brand" href="/"><img src="{{ site.image }}" alt="" />{{ site.shortName }}</a>
+      <p class="role">{{ site.jobTitle }}</p>
       <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       <nav id="menu" aria-label="Main">
         {%- for item in navigation %}

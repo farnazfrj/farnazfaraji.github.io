@@ -176,3 +176,21 @@ body{display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-rows:1
 .top nav a{padding:10px 24px}
 main{grid-column:2;grid-row:1}footer{grid-column:2;grid-row:2}
 }
+
+/* Photo and job title above the menu. On computers the home page leaves its own copy out */
+.brand img{display:block;object-fit:cover;object-position:50% 25%}
+@media(max-width:899px){
+.role{display:none}
+.top .brand{display:flex;align-items:center;gap:12px}
+.brand img{width:44px;height:44px;border-radius:50%}
+body:has(main:not([hidden]) .hello) .brand img{display:none}
+}
+@media(min-width:900px){
+.top .wrap{padding:28px 0}
+.top .brand{padding:0 24px}
+.brand img{width:100%;aspect-ratio:1;margin-bottom:16px}
+.role{margin:6px 0 20px;padding:0 24px;font-size:14px;line-height:1.5;color:var(--quiet)}
+.hello>.wrap:first-child{grid-template-columns:minmax(0,1fr)}
+.hello>.wrap:first-child>img,.hi .title{display:none}
+.hi h1{margin-bottom:10px}
+}

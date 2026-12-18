@@ -20,7 +20,7 @@ Originally based on [Academic CV](https://github.com/simamojtahedi/Academic-cv) 
 | Selected works boxes | `src/_data/works.json` |
 | Pages for each selected work | the files in `src/selected-works/` |
 | Courses, workshops, talks | `src/teaching.njk` |
-| Hobbies, memberships, podcast | `src/as-i-am.njk` |
+| Hobbies, memberships | `src/as-i-am.njk` |
 | Mumble Rambles (hidden from the menu for now) | `src/mumble-rambles.njk` |
 | Emails on the Contact page | `src/contact.njk` |
 | Name, job title, profile links | `src/_data/site.json` |

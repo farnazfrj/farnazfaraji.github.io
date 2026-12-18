@@ -115,7 +115,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;margin:0}d
 .roots{--far:#8a5a1f;--naz:#2f5f94;margin:0;display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:16px 48px;align-items:center}
 .roots svg{display:block;width:100%}
 .roots text{font:400 15px var(--sans);text-anchor:middle}
-.roots .word{font-size:64px;font-weight:600}
+.roots .word{font-size:42px;font-weight:600}
 .roots path{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1;animation:grow 1.8s ease-out}
 .roots .ground{stroke:#9aa0a7;stroke-width:1.5;stroke-dasharray:none;animation:none}
 .roots .far{fill:var(--far);color:var(--far)}.roots .naz{fill:var(--naz);color:var(--naz)}

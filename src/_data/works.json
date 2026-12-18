@@ -30,5 +30,13 @@
     "image": "/files/works/rey-cement-factory.jpg",
     "alt": "Courtyard of the Rey Cement Factory in Tehran, with a brick tower and two chimneys",
     "url": "/selected-works/tehran-industrial-heritage/"
+  },
+  {
+    "title": "Rome Living Lab",
+    "kind": "Collaborative design with Dr Tinatin Meparishvili, 2021",
+    "summary": "Minimal Intervention, Maximum Access: a proposal to reconnect people with the Tiber and its industrial and archaeological heritage.",
+    "image": "/files/works/rome-tiber-steps.jpg",
+    "alt": "Stone steps and an arched brick bridge beside the Tiber in Rome",
+    "url": "/selected-works/rome-living-lab/"
   }
 ]

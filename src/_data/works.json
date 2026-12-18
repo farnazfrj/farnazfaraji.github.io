@@ -22,5 +22,13 @@
     "image": "/files/works/mapping-heritage.jpg",
     "alt": "Opening screen of the Mapping Heritage template, with the title over a photograph of a castle",
     "url": "https://icomossdgwg.com/mapping-heritage/"
+  },
+  {
+    "title": "Mapping Tehran’s Industrial Heritage",
+    "kind": "Heritage survey and web GIS, 2019 – 2020",
+    "summary": "More than 370 factories, mills, printing houses and warehouses, assessed for their heritage value and their potential for reuse.",
+    "image": "/files/works/rey-cement-factory.jpg",
+    "alt": "Courtyard of the Rey Cement Factory in Tehran, with a brick tower and two chimneys",
+    "url": "/selected-works/tehran-industrial-heritage/"
   }
 ]

@@ -45,36 +45,12 @@
       "title": "Journal Papers",
       "items": [
         {
-          "title": "Reframing Historic Landscape Characterisation (HLC) Approach in the Iranian Context: An Analysis Based on the Existing Laws and Regulations.",
-          "venue": "Culture of Islamic Architecture and Urbanism Journal.",
-          "date": "Under revision",
-          "link": "",
-          "github": "",
-          "writers": ["Faraji, F.", "Fadaei Nezhad, S."]
-        },
-        {
           "title": "Re-mapping Belonging: Integrating Immigrant Perceptions into Historic Landscape Characterisation through PPGIS.",
           "venue": "Landscape Research.",
           "date": "Accepted",
           "link": "",
           "github": "",
           "writers": ["Faraji, F.", "van Manen, N.", "Carrer, F.", "Burgers, G. "]
-        },
-        {
-          "title": "Perceiving Place Through Practice: Iranian Immigrants’ Landscape Perceptions and Place-making in Manchester.",
-          "venue": "Landscape and Urban Planning.",
-          "date": "Under review",
-          "link": "",
-          "github": "",
-          "writers": ["Faraji, F.", "Carrer, F.", "van Manen, N.", "Burgers, G. "]
-        },
-        {
-          "title": "Walking Memoryscapes: Using Mobile Qualitative Methods to Capture Iranian Immigrants’ Landscape Perception in Manchester.",
-          "venue": "Heritage & Society.",
-          "date": "Under review",
-          "link": "",
-          "github": "",
-          "writers": ["Faraji, F.", "van Manen, N.", "Burgers, G. "]
         },
         {
           "title": "Development of the Planning Framework of the Conservation for World Heritage Site of Maymand Cultural Landscape.",
@@ -107,6 +83,30 @@
           "link": "",
           "github": "",
           "writers": ["Rezaei, N. ", "Faraji, F. "]
+        },
+        {
+          "title": "Perceiving Place Through Practice: Iranian Immigrants’ Landscape Perceptions and Place-making in Manchester.",
+          "venue": "Landscape and Urban Planning.",
+          "date": "Under review",
+          "link": "",
+          "github": "",
+          "writers": ["Faraji, F.", "Carrer, F.", "van Manen, N.", "Burgers, G. "]
+        },
+        {
+          "title": "Walking Memoryscapes: Using Mobile Qualitative Methods to Capture Iranian Immigrants’ Landscape Perception in Manchester.",
+          "venue": "Heritage & Society.",
+          "date": "Under review",
+          "link": "",
+          "github": "",
+          "writers": ["Faraji, F.", "van Manen, N.", "Burgers, G. "]
+        },
+        {
+          "title": "Reframing Historic Landscape Characterisation (HLC) Approach in the Iranian Context: An Analysis Based on the Existing Laws and Regulations.",
+          "venue": "Culture of Islamic Architecture and Urbanism Journal.",
+          "date": "Under revision",
+          "link": "",
+          "github": "",
+          "writers": ["Faraji, F.", "Fadaei Nezhad, S."]
         }
       ]
     },

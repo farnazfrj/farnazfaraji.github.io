@@ -1,0 +1,24 @@
+<div class="moran">
+<style>
+.moran{margin-top:34px;max-width:62em}.moran h3{margin:26px 0 8px}.moran h3:first-of-type{margin-top:0}.moran p{margin:0 0 12px;max-width:46em}
+.moran ul{list-style:none;margin:14px 0;padding:0}.moran li{display:grid;grid-template-columns:18px minmax(0,130px) minmax(0,1fr);gap:0 12px;padding:10px 0;border-top:1px solid var(--line)}
+.moran i{width:16px;height:16px;margin-top:5px;border:1px solid rgba(0,0,0,.25)}
+@media(max-width:600px){.moran li{grid-template-columns:18px minmax(0,1fr)}.moran li span{grid-column:2}}
+</style>
+<h3>What Local Moran’s I does</h3>
+<p>A map of ratings shows where values are high or low, but not whether a pattern is more than chance. Local Moran’s I (Anselin, 1995) tests this. It compares each area with its neighbours and asks whether they are more alike, or more different, than chance would explain.</p>
+<h3>How to read the cluster map</h3>
+<ul>
+<li><i style="background:#f4b6b0"></i><b>High-High</b><span>A cluster: a highly valued area among other highly valued areas</span></li>
+<li><i style="background:#e31a1c"></i><b>High-Low</b><span>An outlier: a highly valued area among lower ones</span></li>
+<li><i style="background:#1f55e0"></i><b>Low-High</b><span>An outlier: a lower area among highly valued ones</span></li>
+<li><i style="background:#b9e0ee"></i><b>Low-Low</b><span>A cluster of low values. None was found, probably because people mostly marked places they like</span></li>
+<li><i style="background:#828282"></i><b>Not significant</b><span>No clear pattern between the area and its neighbours</span></li>
+</ul>
+<h3>How I used it</h3>
+<p>Participants rated each place in five steps, from very negative to very positive. I ran the Cluster and Outlier Analysis tool in ArcGIS Pro on these ratings. I then compared the result with the character map, which shows how people described each place and was not made with Moran’s I, and with the memories they shared.</p>
+<h3>What it showed</h3>
+<p>Places around Exchange Square and Market Street form a High-High cluster. People linked this area with meeting family and friends, cultural events and places in Iran. The outliers show that a place can be valued differently from the streets around it.</p>
+<h3>What to keep in mind</h3>
+<p>The method expects continuous numbers, and these ratings have only five steps. Few negative places were marked. I therefore read the map as a guide to patterns, and used people’s own accounts to explain them.</p>
+</div>

@@ -8,7 +8,7 @@ permalink: /contact/
 <ul class="rows">
   <li><span class="when">Aberdeen</span><div><h3><a href="mailto:naz.faraji@abdn.ac.uk">naz.faraji@abdn.ac.uk</a></h3></div></li>
   <li><span class="when">Newcastle</span><div><h3><a href="mailto:farnaz.faraji@newcastle.ac.uk">farnaz.faraji@newcastle.ac.uk</a></h3></div></li>
-  <li><span class="when">Personal</span><div><h3>{{ site.email | replace("@", "[at]") }}</h3></div></li>
+  <li><span class="when">Personal</span><div><h3><a href="mailto:{{ site.email }}">{{ site.email }}</a></h3></div></li>
   <li><span class="when">Elsewhere</span><div class="icons named">
     {%- for link in site.social %}
     <a href="{{ link.url }}" target="_blank" rel="noopener"><img src="{{ link.icon }}" alt="" />{{ link.name }}</a>
